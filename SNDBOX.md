@@ -1,5 +1,3 @@
-# SNDBOX
-
 *This project was created as part of an Interactive Media class final in collabration with another student.*
 
 **What you need:** 
